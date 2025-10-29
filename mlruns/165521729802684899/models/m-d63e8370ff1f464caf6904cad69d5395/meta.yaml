@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/N%20R%20TEJA%20PRAKASH/Desktop/mlflow/2-DLMLFLOW/mlruns/165521729802684899/models/m-d63e8370ff1f464caf6904cad69d5395/artifacts
+creation_timestamp: 1761716494333
+experiment_id: '165521729802684899'
+last_updated_timestamp: 1761716614803
+model_id: m-d63e8370ff1f464caf6904cad69d5395
+model_type: null
+name: model
+source_run_id: 28ff5e45562e48039e105f532256e7a7
+status: 2
+status_message: null

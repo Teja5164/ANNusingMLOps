@@ -1,0 +1,28 @@
+artifact_path: file:///c:/Users/N%20R%20TEJA%20PRAKASH/Desktop/mlflow/2-DLMLFLOW/mlruns/165521729802684899/models/m-237ec252e40443fb988f52a2b94b7e60/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.10.0
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+is_signature_from_type_hint: false
+mlflow_version: 3.5.1
+model_id: m-237ec252e40443fb988f52a2b94b7e60
+model_size_bytes: 28785
+model_uuid: m-237ec252e40443fb988f52a2b94b7e60
+prompts: null
+run_id: 9acc01438af84d31a9da02f85e7e3d2c
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 11]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-29 05:45:43.427711'
